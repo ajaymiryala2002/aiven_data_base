@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2">
+        <tr>
+            <th>name</th>
+            <th>pin</th>
+            <th>email</th>
+        </tr>
+        {% for x in data %}
+        <tr>
+            <td>{{x.name}}</td>
+            <td>{{x.pin}}</td>
+            <td>{{x.email}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <a href="{% url 'employee_form' %}">Employee_Form</a>
+</body>
+</html>
